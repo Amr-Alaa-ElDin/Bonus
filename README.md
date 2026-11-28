@@ -4,6 +4,14 @@
 
 ---
 
+## 📸 Screenshots
+
+![Dashboard](assets/screenshots/dashboard.png)
+![Rewards Store](assets/screenshots/rewards_store.png)
+![Activity Log](assets/screenshots/activity_log.png)
+
+---
+
 ## ✨ Key Features
 
 * **🎯 Point-to-Card Virtual Economy:** Children earn or lose points (`+/-`) for daily tasks, habits, and behavior. Every **100 points** automatically converts into **1 Card**.
