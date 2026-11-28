@@ -21,41 +21,9 @@
 
 ---
 
-## 🚀 Getting Started
-
-### Prerequisites
-
-* [Flutter SDK](https://docs.flutter.dev/get-started/install) (3.x or higher recommended)
-* [Dart SDK](https://dart.dev/get-dart)
-* A configured [Firebase Project](https://console.firebase.google.com/)
-* [FlutterFire CLI](https://firebase.flutter.dev/docs/cli/) (for Firebase setup)
-
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/Amr-Alaa-ElDin/bonus.git
-   cd bonus
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   flutter pub get
-   ```
-
-3. **Configure Firebase:**
-   * Create a new project in the Firebase Console.
-   * Enable **Authentication** and **Cloud Firestore**.
-   * Run the FlutterFire CLI to link your Firebase project and generate `firebase_options.dart`:
-     ```bash
-     flutterfire configure
-     ```
-
-4. **Run the app:**
-   ```bash
-   flutter run
-   ```
-
+## 🚀 Download
+- App is in progress (30% complete)
+- Will be released for Android & iOS
 ---
 
 
