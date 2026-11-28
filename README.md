@@ -58,19 +58,6 @@
 
 ---
 
-## 📂 Project Structure
-
-```text
-lib/
-├── core/            # Constants, themes, utilities, and shared widgets
-├── features/        # Feature-first modules (auth, dashboard, rewards, sync)
-│   ├── data/        # Repositories and Firebase data sources
-│   ├── domain/      # Models and business logic (e.g., Point-to-Card rules)
-│   └── presentation/# UI screens, widgets, and Riverpod providers/notifiers
-└── main.dart        # App entry point and ProviderScope setup
-```
-
----
 
 ## 🗺️ Roadmap
 
@@ -78,14 +65,6 @@ lib/
 - [x] Multi-caregiver profile linking via Sync Key
 - [x] Custom Rewards Store & redemption flow
 - [x] Role-based activity logs
-- [ ] Push notifications for point updates and reward redemptions
-- [ ] Child-facing PIN/view-only mode
-
----
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/your-username/bonus/issues).
 
 ---
 
