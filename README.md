@@ -2,7 +2,6 @@
 
 **Bonus** is a cross-platform mobile application built with **Flutter**, **Riverpod**, and **Firebase** designed to help parents and teachers track, motivate, and reward children's daily behavior through a simple, engaging virtual economy.
 
----
 
 ## 📸 Screenshots
 
@@ -14,7 +13,6 @@
     &nbsp;&nbsp;&nbsp;
   <img src="screenshots/2.png" alt="Home" width="250"/>  
 </div>
----
 
 ## ✨ Key Features
 
@@ -23,7 +21,6 @@
 * **🔑 Multi-Caregiver Sync:** Parents, guardians, and teachers can seamlessly link to the same child's profile across devices using a unique **Sync Key** (e.g., `A8F-92K`).
 * **📋 Role-Based Activity Log:** Full transparency and accountability with a real-time history log tracking exactly which caregiver added or deducted points, for what reason, and when.
 
----
 
 ## 🛠️ Tech Stack
 
@@ -31,12 +28,10 @@
 * **State Management:** [Riverpod](https://riverpod.dev/)
 * **Backend & Database:** [Firebase](https://firebase.google.com/) (Cloud Firestore, Firebase Authentication)
 
----
 
 ## 🚀 Download
 - App is in progress (30% complete)
 - Will be released for Android & iOS
----
 
 
 ## 🗺️ Roadmap
@@ -46,7 +41,6 @@
 - [x] Custom Rewards Store & redemption flow
 - [x] Role-based activity logs
 
----
 
 ## 📄 License
 
