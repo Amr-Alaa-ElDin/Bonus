@@ -34,14 +34,6 @@
 - Will be released for Android & iOS
 
 
-## 🗺️ Roadmap
-
-- [x] Core Point-to-Card conversion engine
-- [x] Multi-caregiver profile linking via Sync Key
-- [x] Custom Rewards Store & redemption flow
-- [x] Role-based activity logs
-
-
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
