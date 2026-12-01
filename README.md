@@ -6,11 +6,14 @@
 
 ## 📸 Screenshots
 
-![Login](screenshots/1.png)
-![Home](screenshots/2.png)
-![Arabic Support](screenshots/3.png)
-![Profile](screenshots/1.png)
 
+<div align="center">
+  <img src="screenshots/1.png" alt="Login" width="250"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="screenshots/3.png" alt="Arabic Support" width="250"/>
+    &nbsp;&nbsp;&nbsp;
+  <img src="screenshots/2.png" alt="Home" width="250"/>  
+</div>
 ---
 
 ## ✨ Key Features
