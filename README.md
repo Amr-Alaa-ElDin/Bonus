@@ -1,4 +1,4 @@
-# 🌟 Bonus
+# 🌟 Bonus (in-progress)
 
 **Bonus** is a cross-platform mobile application built with **Flutter**, **Riverpod**, and **Firebase** designed to help parents and teachers track, motivate, and reward children's daily behavior through a simple, engaging virtual economy.
 
@@ -6,15 +6,16 @@
 
 ## 📸 Screenshots
 
-![Dashboard](assets/screenshots/dashboard.png)
-![Rewards Store](assets/screenshots/rewards_store.png)
-![Activity Log](assets/screenshots/activity_log.png)
+![Login](screenshots/1.png)
+![Home](screenshots/2.png)
+![Arabic Support](screenshots/3.png)
+![Profile](screenshots/1.png)
 
 ---
 
 ## ✨ Key Features
 
-* **🎯 Point-to-Card Virtual Economy:** Children earn or lose points (`+/-`) for daily tasks, habits, and behavior. Every **100 points** automatically converts into **1 Card**.
+* **🎯 Point-to-Card:** Children earn or lose points (`+/-`) for daily tasks, habits, and behavior. Every **100 points** automatically converts into **1 Card**.
 * **🎁 Custom Rewards Store:** Parents and teachers can create customized, real-world rewards (e.g., *"30 mins extra screen time"*, *"Trip to the zoo"*) priced in Cards. Children can browse the store and redeem their Cards once they reach their goals.
 * **🔑 Multi-Caregiver Sync:** Parents, guardians, and teachers can seamlessly link to the same child's profile across devices using a unique **Sync Key** (e.g., `A8F-92K`).
 * **📋 Role-Based Activity Log:** Full transparency and accountability with a real-time history log tracking exactly which caregiver added or deducted points, for what reason, and when.
